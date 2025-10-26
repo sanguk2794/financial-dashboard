@@ -1,0 +1,8 @@
+package com.example.financial.service
+
+import org.springframework.stereotype.Service
+
+@Service
+class FinancialService {
+    // Business logic methods will be added here
+}
